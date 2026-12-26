@@ -1,7 +1,9 @@
 # Lab10Web — Aplikasi Modular PHP OOP
 
 nama:margarretha futri irwan
+
 kelas:1253E
+
 nim:312510337
 
 Aplikasi web modular berbasis PHP OOP dengan router whitelist (`PATH_INFO`), clean URL (`mod_rewrite`), template terpisah, dan operasi CRUD artikel menggunakan PDO.
